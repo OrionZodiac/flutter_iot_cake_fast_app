@@ -168,9 +168,18 @@ class _CakeShopListUiState extends State<CakeShopListUi> {
                 },
                 itemBuilder: (context, index) {
                   return ListTile(
-                    onTap: () {},
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => CakeShopDetailUi(
+                            cakeShopDetail: detailsCakeShop[index],
+                          ),
+                        ),
+                      );
+                    },
                     leading: Image.asset(
-                      'assets/images/${imagesCakeShop[index]}',
+                      'assets/images/${detailsCakeShop[index].image1}',
                     ),
                     title: Text(
                       detailsCakeShop[index].name!,

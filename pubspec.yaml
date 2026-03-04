@@ -12,20 +12,20 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  url_launcher: ^6.3.2
-  map_launcher: ^4.4.3
-  carousel_slider: ^5.1.2
-  dots_indicator: ^4.0.1
-
-  
-  cupertino_icons: ^1.0.8
-  google_fonts: ^8.0.0
-  font_awesome_flutter: ^10.12.0
+  url_launcher: ^6.3.2 # เปิดลิงค์ภายนอก
+  # map_launcher: ^4.4.3
+  carousel_slider: ^5.1.2 # ใช้สร้าง slider
+  #                                      dots_indicator: ^4.0.1 
+  latlong2: ^0.9.1 # เปิดพิกัดบนปผนที่
+  flutter_map: ^8.2.2 # แสงแผนที่
+  cupertino_icons: ^1.0.8 # 
+  google_fonts: ^8.0.0 # ใช้ฟอนต์จาก google font 
+  font_awesome_flutter: ^10.12.0 # ใช้งาน icons
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  icons_launcher: ^3.0.3
+  icons_launcher: ^3.0.3 # ใช้สร้่าง icons จากภาพ
 
 
 icons_launcher:
